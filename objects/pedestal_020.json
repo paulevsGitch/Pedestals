@@ -29,5 +29,8 @@
 		"cz": "Podstavec: dělo",
 		"de": "Sockel: Kanone",
 		"hu": "Talapzat: ágyú"
+	},
+	"palette": {
+		"group": "GroupPEDESTALS"
 	}
 }

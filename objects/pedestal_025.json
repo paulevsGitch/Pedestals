@@ -29,5 +29,8 @@
 		"cz": "Podstavec: moždíř",
 		"de": "Sockel: Mörser",
 		"hu": "Talapzat: aknavető"
+	},
+	"palette": {
+		"group": "GroupPEDESTALS"
 	}
 }

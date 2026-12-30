@@ -29,5 +29,8 @@
 		"cz": "Podstavec: raketomet",
 		"de": "Sockel: Raketenwerfer",
 		"hu": "Talapzat: rakétavető"
+	},
+	"palette": {
+		"group": "GroupPEDESTALS"
 	}
 }

@@ -29,5 +29,8 @@
 		"cz": "Podstavec: jaderný moždíř",
 		"de": "Sockel: Nuklearmörser",
 		"hu": "Talapzat: nukleáris aknavető"
+	},
+	"palette": {
+		"group": "GroupPEDESTALS"
 	}
 }

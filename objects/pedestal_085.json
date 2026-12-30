@@ -18,5 +18,8 @@
 		"cz": "Podstavec: opravárenský vůz",
 		"de": "Sockel: Reparaturwagen",
 		"hu": "Talapzat: javítókocsi"
+	},
+	"palette": {
+		"group": "GroupPEDESTALS"
 	}
 }

@@ -18,5 +18,8 @@
 		"cz": "Podstavec: zápalný vůz",
 		"de": "Sockel: Brandwagen",
 		"hu": "Talapzat: gyújtókocsi"
+	},
+	"palette": {
+		"group": "GroupPEDESTALS"
 	}
 }

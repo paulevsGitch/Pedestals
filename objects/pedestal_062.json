@@ -29,5 +29,8 @@
 		"cz": "Podstavec: jaderný raketomet",
 		"de": "Sockel: Nuklearraketenwerfer",
 		"hu": "Talapzat: nukleáris rakétavető"
+	},
+	"palette": {
+		"group": "GroupPEDESTALS"
 	}
 }

@@ -18,5 +18,8 @@
 		"cz": "Podstavec: osobní vagon",
 		"de": "Sockel: Personenwagen",
 		"hu": "Talapzat: személykocsi"
+	},
+	"palette": {
+		"group": "GroupPEDESTALS"
 	}
 }

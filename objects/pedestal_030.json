@@ -29,5 +29,8 @@
 		"cz": "Podstavec: protiletadlové dělo",
 		"de": "Sockel: Flak",
 		"hu": "Talapzat: légvédelmi ágyú"
+	},
+	"palette": {
+		"group": "GroupPEDESTALS"
 	}
 }

@@ -18,5 +18,8 @@
 		"cz": "Podstavec: vozík",
 		"de": "Sockel: Wagen",
 		"hu": "Talapzat: kocsi"
+	},
+	"palette": {
+		"group": "GroupPEDESTALS"
 	}
 }

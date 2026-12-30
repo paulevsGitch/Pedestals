@@ -23,5 +23,8 @@
 		"cz": "Podstavec: lehká lokomotiva",
 		"de": "Sockel: Leichte Lokomotive",
 		"hu": "Talapzat: könnyű mozdony"
+	},
+	"palette": {
+		"group": "GroupPEDESTALS"
 	}
 }

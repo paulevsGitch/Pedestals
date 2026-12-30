@@ -18,5 +18,8 @@
 		"cz": "Podstavec: těžká lokomotiva",
 		"de": "Sockel: Schwere Lokomotive",
 		"hu": "Talapzat: nehéz mozdony"
+	},
+	"palette": {
+		"group": "GroupPEDESTALS"
 	}
 }

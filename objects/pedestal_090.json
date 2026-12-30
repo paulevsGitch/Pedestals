@@ -29,5 +29,8 @@
 		"cz": "Podstavec: plamenomet",
 		"de": "Sockel: Flammenwerfer",
 		"hu": "Talapzat: lángszóró"
+	},
+	"palette": {
+		"group": "GroupPEDESTALS"
 	}
 }

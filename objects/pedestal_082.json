@@ -29,5 +29,8 @@
 		"cz": "Podstavec: výsadkový vagon",
 		"de": "Sockel: Truppentransportwagen",
 		"hu": "Talapzat: deszantkocsi"
+	},
+	"palette": {
+		"group": "GroupPEDESTALS"
 	}
 }

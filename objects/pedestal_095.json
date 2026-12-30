@@ -18,5 +18,8 @@
 		"cz": "Podstavec: nákladní vagon",
 		"de": "Sockel: Güterwagen",
 		"hu": "Talapzat: teherkocsi"
+	},
+	"palette": {
+		"group": "GroupPEDESTALS"
 	}
 }

@@ -29,5 +29,8 @@
 		"cz": "Podstavec: letecká plošina",
 		"de": "Sockel: Flugplattform",
 		"hu": "Talapzat: légijármű-platform"
+	},
+	"palette": {
+		"group": "GroupPEDESTALS"
 	}
 }

@@ -18,5 +18,8 @@
 		"cz": "Podstavec: drezína",
 		"de": "Sockel: Draisine",
 		"hu": "Talapzat: csille"
+	},
+	"palette": {
+		"group": "GroupPEDESTALS"
 	}
 }

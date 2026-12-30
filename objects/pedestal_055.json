@@ -18,5 +18,8 @@
 		"cz": "Podstavec: cisterna",
 		"de": "Sockel: Kesselwagen",
 		"hu": "Talapzat: tartálykocsi"
+	},
+	"palette": {
+		"group": "GroupPEDESTALS"
 	}
 }

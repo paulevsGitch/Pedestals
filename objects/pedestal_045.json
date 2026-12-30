@@ -18,5 +18,8 @@
 		"cz": "Podstavec: arzenál",
 		"de": "Sockel: Arsenal",
 		"hu": "Talapzat: arzenál"
+	},
+	"palette": {
+		"group": "GroupPEDESTALS"
 	}
 }
