@@ -1,0 +1,33 @@
+{
+	"format": 1,
+	"base": "pedestals:pedestal_005",
+	"linkNvid": {
+		"spriteType": "OBJECT",
+		"spriteClass": "OBJECT",
+		"imageFile": "vid/015wheel.vid",
+		"syncWithParent": 1,
+		"nDir": 32,
+		"gammaR": 100,
+		"gammaG": 88,
+		"gammaB": 118,
+		"linkOffsetZ": 11,
+		"linkNvid": {
+			"spriteType": "OBJECT",
+			"spriteClass": "OBJECT",
+			"imageFile": "vid/026.vid",
+			"syncWithParent": 1,
+			"nDir": 32,
+			"gammaR": 100,
+			"gammaG": 88,
+			"gammaB": 118
+		}
+	},
+	"names": {
+		"ru": "Пьедестал: мортира",
+		"en": "",
+		"pl": "",
+		"cz": "",
+		"de": "",
+		"hu": ""
+	}
+}

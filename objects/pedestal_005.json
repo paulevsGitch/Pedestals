@@ -1,0 +1,27 @@
+{
+	"format": 1,
+	"name": "Pedestal",
+	"spriteType": "OBJECT",
+	"spriteClass": "OBJECT",
+	"nDir": 8,
+	"imageFile": "vid/pedestal.vid",
+	"linkOffsetZ": 20,
+	"linkNvid": {
+		"spriteType": "OBJECT",
+		"spriteClass": "OBJECT",
+		"imageFile": "vid/005.vid",
+		"syncWithParent": 1,
+		"nDir": 32,
+		"gammaR": 100,
+		"gammaG": 88,
+		"gammaB": 118
+	},
+	"names": {
+		"ru": "Пьедестал: паровоз малый",
+		"en": "",
+		"pl": "",
+		"cz": "",
+		"de": "",
+		"hu": ""
+	}
+}
