@@ -13,10 +13,10 @@
 	},
 	"names": {
 		"ru": "Пьедестал: цистерна",
-		"en": "",
-		"pl": "",
-		"cz": "",
-		"de": "",
-		"hu": ""
+		"en": "Pedestal: Tank Car",
+		"pl": "Piedestał: cysterna",
+		"cz": "Podstavec: cisterna",
+		"de": "Sockel: Kesselwagen",
+		"hu": "Talapzat: tartálykocsi"
 	}
 }

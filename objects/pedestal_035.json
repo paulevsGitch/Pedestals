@@ -24,10 +24,10 @@
 	},
 	"names": {
 		"ru": "Пьедестал: авиаплатформа",
-		"en": "",
-		"pl": "",
-		"cz": "",
-		"de": "",
-		"hu": ""
+		"en": "Pedestal: Air Platform",
+		"pl": "Piedestał: platforma lotnicza",
+		"cz": "Podstavec: letecká plošina",
+		"de": "Sockel: Flugplattform",
+		"hu": "Talapzat: légijármű-platform"
 	}
 }

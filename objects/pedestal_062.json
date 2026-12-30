@@ -20,14 +20,14 @@
 			"gammaR": 100,
 			"gammaG": 88,
 			"gammaB": 118
-		},
+		}
+	},
 	"names": {
 		"ru": "Пьедестал: ракетница ядреная",
-		"en": "",
-		"pl": "",
-		"cz": "",
-		"de": "",
-		"hu": ""
-	}
+		"en": "Pedestal: Nuclear Rocket Launcher",
+		"pl": "Piedestał: wyrzutnia rakiet jądrowych",
+		"cz": "Podstavec: jaderný raketomet",
+		"de": "Sockel: Nuklearraketenwerfer",
+		"hu": "Talapzat: nukleáris rakétavető"
 	}
 }

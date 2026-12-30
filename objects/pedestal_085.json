@@ -13,10 +13,10 @@
 	},
 	"names": {
 		"ru": "Пьедестал: ремонтник",
-		"en": "",
-		"pl": "",
-		"cz": "",
-		"de": "",
-		"hu": ""
+		"en": "Pedestal: Repair Car",
+		"pl": "Piedestał: wagon naprawczy",
+		"cz": "Podstavec: opravárenský vůz",
+		"de": "Sockel: Reparaturwagen",
+		"hu": "Talapzat: javítókocsi"
 	}
 }
